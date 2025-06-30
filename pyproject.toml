@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["WF4Py", "WF4Py.waveform_models", "WF4Py.WFfiles"]
+
+[tool.setuptools.package-data]
+WF4Py = ["*.txt", "*.h5"]
+
+[project]
+name = "WF4Py"
+version = "1.1.0"
+authors = [ { name="Francesco Iacovelli", email="francesco.iacovelli@unige.ch" } ]
+description = "Gravitational waves waveform models in pure Python language"
+readme   = "README.md"
+license  = "GPL-3.0-or-later"
+keywords = ["gravitational waves","waveform"]
+dependencies = ["numpy","scipy","h5py"]
+
+# See: https://pypi.org/pypi?:action=list_classifiers
+classifiers = [
+        "Development Status :: 3 - Alpha",
+        "Intended Audience :: Developers",
+        "Intended Audience :: Education",
+        "Intended Audience :: Science/Research",
+        "Natural Language :: English",
+        "Operating System :: OS Independent",
+        "Programming Language :: Python :: 3",
+        "Topic :: Scientific/Engineering :: Physics",
+        "Topic :: Scientific/Engineering :: Astronomy",
+    ]
+
+[project.urls]
+GitHub = "https://github.com/CosmoStatGW/WF4Py"
+ReadTheDocs = "https://wf4py.readthedocs.io"
